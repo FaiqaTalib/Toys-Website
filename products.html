@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Toyo Toys | All Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="\images\icon\teddy-bear.png">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <div class="logo-icon">🧸</div>
+            <div class="logo-text">
+                <h1>TOYO TOYS</h1>
+                <p>Explore & Compare</p>
+            </div>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+    </div>
+    <nav class="main-nav" id="mainNav">
+        <a href="index.html">🏠 Home</a>
+        <a href="products.html" class="active">🧸 Our Toys</a>
+        <a href="contact.html">📞 Contact Us</a>
+    </nav>
+</header>
+
+<main>
+    
+    <div class="filter-container">
+        <div class="filter-group">
+            <span class="filter-label">🎯 Brand:</span>
+            <button class="filter-btn" data-brand="all">All</button>
+            <button class="filter-btn" data-brand="MATTEL">MATTEL</button>
+            <button class="filter-btn" data-brand="LEGO">LEGO</button>
+            <button class="filter-btn" data-brand="Hasbro">Hasbro</button>
+            <button class="filter-btn" data-brand="Fisher-Price">Fisher-Price</button>
+        </div>
+        <div class="filter-group">
+            <span class="filter-label">👶 Age:</span>
+            <button class="filter-btn" data-age="all">All</button>
+            <button class="filter-btn" data-age="2-4">2-4 yrs</button>
+            <button class="filter-btn" data-age="5-8">5-8 yrs</button>
+            <button class="filter-btn" data-age="9-12">9-12 yrs</button>
+        </div>
+        <div class="filter-group">
+            <button class="filter-btn reset-btn" id="resetFilters">⟳ Reset</button>
+        </div>
+    </div>
+
+    
+    <div class="compare-bar" id="compareBar">
+        <span>📋 <strong>Compare Products</strong></span>
+        <span id="compareCount">0</span> selected
+        <button id="viewCompareBtn" class="compare-action-btn">🔍 Compare Now</button>
+        <button id="clearCompareBtn" class="clear-compare-btn">Clear All</button>
+    </div>
+
+    
+    <div class="products-container">
+        <h2 class="section-title">🎨 All Toys Collection <span id="filterResultCount"></span></h2>
+        <div class="product-grid" id="productGrid">
+            
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>Toyo Toys</h4>
+            <p>Bringing smiles since 2010</p>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+            <h4>Download Specs</h4>
+            <p>Click 📄 on any toy</p>
+        </div>
+    </div>
+    <p>&copy; 2026 Toyo Toys | Play, Learn, Grow</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

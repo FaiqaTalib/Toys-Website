@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Toyo Toys | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="\images\icon\teddy-bear.png">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">
+            <div class="logo-icon">🧸</div>
+            <div class="logo-text">
+                <h1>TOYO TOYS</h1>
+                <p>We'd Love to Hear From You</p>
+            </div>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+    </div>
+    <nav class="main-nav" id="mainNav">
+        <a href="index.html">🏠 Home</a>
+        <a href="products.html">🧸 Our Toys</a>
+        <a href="contact.html" class="active">📞 Contact Us</a>
+    </nav>
+</header>
+
+<main class="contact-page">
+    <div class="contact-wrapper">
+        <div class="contact-info">
+            <h2>📍 Our Shop Location</h2>
+            <p><strong>Toyo Toys Private Limited</strong><br>
+            B255, Saadi town,<br>
+            Scheme 33, Karachi - street 6<br>
+            Division, Sindh</p>
+            
+            <h2>📧 Email Support</h2>
+            <a href="mailto:care@toyotoys.com?subject=Enquiry%20about%20Toys&body=Hello%20Toyo%20Toys%20Team,%0A%0AI%20would%20like%20to%20know%20more%20about..." class="email-btn">
+                ✉️ care@toyotoys.com
+            </a>
+            
+            <h2>📞 Phone</h2>
+            <p>+92 33521 51333<br>+92 3332151371</p>
+            
+            <h2>🕒 Business Hours</h2>
+            <p>Monday - Saturday: 10:00 AM to 7:00 PM<br>Sunday: 11:00 AM to 5:00 PM</p>
+        </div>
+        
+        <!-- Contact Form with Formspree -->
+        <div class="contact-form-container">
+            <h2>📝 Send Us a Message</h2>
+            <form id="contactForm" class="contact-form" action="https://formspree.io/f/xnjywqpl" method="POST">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label>Email Address *</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Optional">
+                </div>
+                <div class="form-group">
+                    <label>Subject *</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Select subject</option>
+                        <option value="Product Enquiry">Product Enquiry</option>
+                        <option value="Order Status">Order Status</option>
+                        <option value="Return/Exchange">Return/Exchange</option>
+                        <option value="Feedback">Feedback</option>
+                    </select>
+                    <span class="error-message" id="subjectError"></span>
+                </div>
+                <div class="form-group">
+                    <label>Message *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit" class="submit-btn" id="submitBtn">✉️ Send Message</button>
+                <p id="formStatus" class="form-status"></p>
+            </form>
+        </div>
+        
+        <div class="contact-note">
+            <p>⭐ <strong>Visit our store</strong> — Experience toys in person!<br>📦 Free shipping on orders above Rs 999</p>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section"><h4>Toyo Toys</h4><p>Bringing smiles since 2010</p></div>
+        <div class="footer-section"><h4>Quick Links</h4><a href="index.html">Home</a><a href="products.html">Products</a><a href="contact.html">Contact</a></div>
+    </div>
+    <p>&copy; 2026 Toyo Toys | Play, Learn, Grow</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
